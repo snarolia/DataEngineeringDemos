@@ -1,0 +1,43 @@
+Hello {{name}}
+
+{% if age>18 %}
+You are an adult
+{% else %}
+you are a minor
+{% endif %}
+
+Shopping List:
+{% for item in items %}
+- {{item}}
+{%endfor%}
+
+Values in uppercase
+This is an {{ demo|upper }} uppercase test
+
+Values in uppercase
+This is an {{ demo|lower }} lowercase test
+
+{% macro greet(name) %}
+Hello {{name}}
+{% endmacro %}
+
+{{greet("Siddharth")}}
+{{greet("Megha")}}
+{{greet("Trayaksh")}}
+
+
+{% macro square(number) %}
+{{number**2}}
+{% endmacro %}
+
+Square of {{num}} is {{square(num)}}
+
+
+{% for user in users %}
+User: {{user.name}}
+{% if user.age > 18 %}
+{{user.name}} is adult
+{% else %}
+{{user.name}} is a minor
+{% endif %}
+{% endfor %}
